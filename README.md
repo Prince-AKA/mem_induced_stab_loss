@@ -1,3 +1,5 @@
+[![DOI](https://zenodo.org)](https://doi.org)
+
 Overview
 
 This repository contains the unified MATLAB pipeline (run_memory_induced_stability_all.m) and precomputed result files (.mat, .csv, .png) used to generate the numerical benchmarks, verification tables, and figures in the paper.
