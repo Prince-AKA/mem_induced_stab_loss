@@ -15,7 +15,7 @@ Repository Contents
 
 File	Description
 run_memory_induced_stability_all.m	      	Unified MATLAB script reproducing all spectral analyses, asymptotic covariance checks, parameter sweeps, Monte Carlo trials, and tuned baseline runs.
-optomech_unified_results.mat	            Core workspace outputs for the nominal benchmark, critical crossing refinement (\(\eta_c \approx 1.022159\)), and local eigenvalue sensitivity decomposition.
+optomech_unified_results.mat	              Core workspace outputs for the nominal benchmark, critical crossing refinement (\(\eta_c \approx 1.022159\)), and local eigenvalue sensitivity decomposition.
 optomech_unified_sweep.csv	              	Tabular results across the 1,000-configuration six-parameter verification study $\(g, \Delta, \gamma_m, Q_{11}, Q_{22}, R\)$ and near-critical asymptotic error scaling (δ = 10⁻² to 10⁻⁶).
 optomech_unified_sweep_results.mat	      	Full MATLAB data structures corresponding to the 1,000-configuration parameter family sweep.
 optomech_unified_sweep.png	              	Summary visualization of the parameter sweep and asymptotic covariance error convergence.
