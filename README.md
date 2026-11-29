@@ -22,7 +22,7 @@ optomech_unified_sweep.png	              Summary visualization of the parameter 
 optomech_unified_mc_results.mat	          Results for the 8,000,000-trial fixed-controller robustness benchmark (80 seeds × 100,000 realizations, seeds 20261127–20261206) at nominal η = 2.
 optomech_unified_trajectory_results.mat	  Time domain / trajectory simulation data comparing closed-loop behavior across designs.
 optomech_unified_trajectory.png	          Trajectory comparison plot generated from the unified pipeline.
-Replot.m                                  Regenerates figures from workspace variables (instead of rerunning the simulation and getting different results entirely)
+Replot.m                                  Optional; regenerates figures from workspace variables (instead of rerunning the simulation and getting different results entirely)
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 
