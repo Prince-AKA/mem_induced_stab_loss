@@ -14,15 +14,15 @@ The benchmark evaluates a four-state optomechanical-inspired linear Gaussian sto
 Repository Contents
 
 File	Description
-run_memory_induced_stability_all.m	      Unified MATLAB script reproducing all spectral analyses, asymptotic covariance checks, parameter sweeps, Monte Carlo trials, and tuned baseline runs.
+run_memory_induced_stability_all.m	      	Unified MATLAB script reproducing all spectral analyses, asymptotic covariance checks, parameter sweeps, Monte Carlo trials, and tuned baseline runs.
 optomech_unified_results.mat	            Core workspace outputs for the nominal benchmark, critical crossing refinement (\(\eta_c \approx 1.022159\)), and local eigenvalue sensitivity decomposition.
-optomech_unified_sweep.csv	              Tabular results across the 1,000-configuration six-parameter verification study $\(g, \Delta, \gamma_m, Q_{11}, Q_{22}, R\)$ and near-critical asymptotic error scaling (δ = 10⁻² to 10⁻⁶).
-optomech_unified_sweep_results.mat	      Full MATLAB data structures corresponding to the 1,000-configuration parameter family sweep.
-optomech_unified_sweep.png	              Summary visualization of the parameter sweep and asymptotic covariance error convergence.
-optomech_unified_mc_results.mat	          Results for the 8,000,000-trial fixed-controller robustness benchmark (80 seeds × 100,000 realizations, seeds 20261127–20261206) at nominal η = 2.
-optomech_unified_trajectory_results.mat	  Time domain / trajectory simulation data comparing closed-loop behavior across designs.
-optomech_unified_trajectory.png	          Trajectory comparison plot generated from the unified pipeline.
-Replot.m                                  Optional; regenerates figures from workspace variables (instead of rerunning the simulation and getting different results entirely)
+optomech_unified_sweep.csv	              	Tabular results across the 1,000-configuration six-parameter verification study $\(g, \Delta, \gamma_m, Q_{11}, Q_{22}, R\)$ and near-critical asymptotic error scaling (δ = 10⁻² to 10⁻⁶).
+optomech_unified_sweep_results.mat	      	Full MATLAB data structures corresponding to the 1,000-configuration parameter family sweep.
+optomech_unified_sweep.png	              	Summary visualization of the parameter sweep and asymptotic covariance error convergence.
+optomech_unified_mc_results.mat	          	Results for the 8,000,000-trial fixed-controller robustness benchmark (80 seeds × 100,000 realizations, seeds 20261127–20261206) at nominal η = 2.
+optomech_unified_trajectory_results.mat	  	Time domain / trajectory simulation data comparing closed-loop behavior across designs.
+optomech_unified_trajectory.png	          	Trajectory comparison plot generated from the unified pipeline.
+Replot.m                                  	Optional; regenerates figures from workspace variables (instead of rerunning the simulation and getting different results entirely)
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 
